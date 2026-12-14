@@ -78,8 +78,8 @@
   **完成标准**：清单建档 + 连续 4 周巡检无遗漏。
 
 - [ ] **T12** LegalAgent（Justin）GitHub 仓库立项待建（记录：2026-09-08）
-  **背景**：全局注册表 2026-09-08 口径更新——项目名已定 `LegalAgent`（原名 LegalCounselAgent）、职称「法务Agent」、纯法务直属用户（财务职能暂时空缺）；但 GitHub 上 `xhqing/LegalAgent` 仓库从未创建（`xhqing/LegalCounselAgent` 也不存在），xhqing README 与 CyberRipple org README 里的 Justin 链接目前均为死链（点开 404）。
-  **要做什么**：按「新建 Agent 项目脚手架与开源约定」完整立项——`gh repo create xhqing/LegalAgent --public` + 双语 README（含 logo 与三徽章 + Visitors）+ `AGENTS.md`（角色：纯法务——合同起草审查、收款结构设计、尽调、证据链、纠纷应对、合规备忘；直属用户、跨组服务全部小组）+ 根目录 `AGENTS.md` 软链 + LICENSE + VERSION + CHANGELOG；建仓后各处链接自然生效，无需回改。
+  **背景**：全局注册表 2026-09-08 口径更新——项目名已定 `LegalAgent`（原名 LegalCounselAgent）、职称「法务Agent」、纯法务直属用户（财务职能暂时空缺）；但 GitHub 上 `carboncmdr/LegalAgent` 仓库从未创建（`carboncmdr/LegalCounselAgent` 也不存在），carboncmdr README 与 CyberRipple org README 里的 Justin 链接目前均为死链（点开 404）。
+  **要做什么**：按「新建 Agent 项目脚手架与开源约定」完整立项——`gh repo create carboncmdr/LegalAgent --public` + 双语 README（含 logo 与三徽章 + Visitors）+ `AGENTS.md`（角色：纯法务——合同起草审查、收款结构设计、尽调、证据链、纠纷应对、合规备忘；直属用户、跨组服务全部小组）+ 根目录 `AGENTS.md` 软链 + LICENSE + VERSION + CHANGELOG；建仓后各处链接自然生效，无需回改。
 
 - [ ] **T9** 跑满 10 个已判定样本后校准口径边界，SOP 升级 v0.3（记录：2026-09-03 20:08）
   **背景**：T6 的校准剩余部分。记录载体已建档启用（台账 `docs/ledger.csv`、日志 `docs/journal.md`），从下一条样本起按 SOP 全量记录。SOP 第 7 节列出四条待校准边界：①「pass / 观望不算动作」的边界是否符合体感；②订金全额退款出现频率；③30 天无推进统一转 lost 是否要按层分级；④`fit_score` 各分数段实际转化率分布。
@@ -87,7 +87,7 @@
 
 - [ ] **T22** LinkedIn 被动线落地：profile 建档 + Open to Work + GitHub 徽章入口（用户执行；记录：2026-10-23 22:58）
   **背景**：用户 2026-10-23 要求恢复 LinkedIn（主动线拉岗已接回 `scripts/job_fetch.py`）。被动线是全组合成本结构最好的动作——一次性投入、零边际成本、价值随时间增长；原 T14 于 2026-10-22 随渠道收敛放弃，本次重新立条（原条目内容见 `TODO-archive.md` 的 T14，标记为「已更新」）。建档属用户手工操作（涉账号安全，不走自动化）。
-  **要做什么**：① profile 建档到 All-star 档（头像、标题、所在地、现职位、≥2 段经历、教育、≥5 技能、≥50 人脉），关键词对齐三份现有简历方向，Featured 区挂 `github.com/xhqing` 作品集；② 开 Open to Work（仅猎头可见；连续两次不回 InMail 会被自动摘标记，每周扫一次消息）；③ **开工前截存 Analytics 快照**（资料浏览数有 90 天窗口、搜索曝光数取当周值、「被搜出的头衔」列表）——不为基线推迟动工；④ 完成后四周看曝光与关键词方向变化，**八周零猎头接触 → 降级为挂着不投入**（绝对判据）；⑤ 主动线首投按 SOP 记台账（source 记 `LinkedIn`），时区 / 签证 / US-only 限制终审看 JD；⑥ 建档完成后把 LinkedIn 入口挂上 GitHub profile README（EN/CN 双版同步改，徽章行形态、不开 open to work 横幅），履历全文不复制进 README。
+  **要做什么**：① profile 建档到 All-star 档（头像、标题、所在地、现职位、≥2 段经历、教育、≥5 技能、≥50 人脉），关键词对齐三份现有简历方向，Featured 区挂 `github.com/carboncmdr` 作品集；② 开 Open to Work（仅猎头可见；连续两次不回 InMail 会被自动摘标记，每周扫一次消息）；③ **开工前截存 Analytics 快照**（资料浏览数有 90 天窗口、搜索曝光数取当周值、「被搜出的头衔」列表）——不为基线推迟动工；④ 完成后四周看曝光与关键词方向变化，**八周零猎头接触 → 降级为挂着不投入**（绝对判据）；⑤ 主动线首投按 SOP 记台账（source 记 `LinkedIn`），时区 / 签证 / US-only 限制终审看 JD；⑥ 建档完成后把 LinkedIn 入口挂上 GitHub profile README（EN/CN 双版同步改，徽章行形态、不开 open to work 横幅），履历全文不复制进 README。
 
 - [ ] **T27** 高职教师岗调研的信息补全与管道化（记录：2026-12-05 15:55）
   **背景**：本轮调研有三处没打穿——① 广州华商职业学院高层次人才引进（12-31 截止）岗位表未抓取，不确定有无硕士岗；② 广东科贸职业学院第五批校编 40 人第一轮（11-24 至 12-04）已截止、改滚动招录，岗位表年龄线只写了博 / 副高 45 岁，硕士岗待确认；③ 8 所已截止院校会在 2027 年 3–5 月重开同名批次（名单见 `docs/jobs/brief-20261205-1514-gz-vocational.md` 第 3 节）。另外 `scripts/job_fetch.py` 目前只有远程口径（`remote_ok()` 会把本地弹性岗过滤掉），这类岗位全靠手工调研。
