@@ -63,10 +63,12 @@
 
 ## 子项目清单
 
-暂无子项目。子项目归属与会话角色见全局 `~/.pi/agent/AGENTS.md`「会话间协作」节的「Leader / Worker 的定义」与 `~/.pi/agent/docs/agents-registry.md` 第 5 条（2026-11-25 用户重新定义，取代 2026-11-07 版）：
+暂无子项目。子项目归属与会话角色见全局 `~/.pi/agent/AGENTS.md`「会话间协作」节的「Leader / Worker 的定义」与 `~/.pi/agent/docs/agents-registry.md` 第 5 条（2026-12-18 用户重命名并拆分 Worker，取代 2026-11-25 版）：
 
 - **agentLeader** = Agent 项目主工作区的 `main` 分支：管理本项目与名下全部子项目的 local main 快进、分支与 worktree、派单、合并 PR、发版与收尾。
-- **subLeader** = 子项目主工作区的 `main` 分支：只管该子项目自身——local main 快进、从自身 main 建删任务 worktree、派 Worker、按全局工作流合并自身 PR、发自身版本、回收 Worker；对上级 Agent 项目与 sibling 子项目只读。
-- **Worker** = 任何项目的非 `main` 分支 worktree：只干当前 worktree 里的活（含 `/add` → `/commit` → push 分支 + PR），不碰 local main、不建删 worktree、不合并 PR、不发版、不写 worktree 以外的项目。
+- **projLeader** = 子项目主工作区的 `main` 分支（旧名 subLeader）：只管该子项目自身——local main 快进、从自身 main 建删任务 worktree、派 projWorker、按全局工作流合并自身 PR、发自身版本、回收 projWorker；对上级 Agent 项目与 sibling 子项目只读。
+- **agentWorker / projWorker** = 非 `main` 分支的 worktree（Agent 项目的叫 agentWorker，子项目的叫 projWorker）：只干当前 worktree 里的活（含 `/add` → `/commit` → push 分支 + PR），不碰 local main、不建删 worktree、不合并 PR、不发版、不写 worktree 以外的项目。
+- 会话命名：Agent 项目的会话用 `<Agent 名>`（如 `Hopkins`）；子项目会话用 `<项目名>-projLeader` / `<项目名>-projWorker`，不用负责人名字。
+- 呼叫协议：只能直接 call 自己负责的项目的 projLeader / projWorker；别人的项目走它的负责人（该 Agent 的 agentLeader），由负责人建 worktree 并派 projWorker。**任何 agent 不得修改其它 agent 项目的任何内容**（代码与规则文档都算），需要变就 call 对方。
 
 子项目根目录放**本仓库实体** `AGENTS.md`（项目定位 / 负责 Agent / 会话角色边界 / 规则索引）与 `.pi/APPEND_SYSTEM.md`（本项目硬约束），两者随仓库提交；**不挂软链接、不写跨仓库 `settings.json` 路径**（2026-11-08 用户立，软链接做法早已废止）。

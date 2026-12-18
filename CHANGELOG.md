@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 变更（会话角色口径改为 projLeader / agentWorker / projWorker，2026-12-18）
+
+- **为什么改**：用户 2026-12-18 在全局重命名并拆分会话角色——`subLeader` → `projLeader`，Worker 按项目类型拆成 `agentWorker`（Agent 项目 worktree）与 `projWorker`（子项目 worktree），子项目会话按 `<项目名>-projLeader` / `<项目名>-projWorker` 命名，并新增硬规则「任何 agent 不得修改其它 agent 项目的任何内容」（权威：`~/.pi/agent/AGENTS.md` 与 `~/.pi/agent/docs/agents-registry.md` 第 5 条）。本项目 `AGENTS.md`「子项目清单」节仍是 2026-11-25 的旧口径，留着会照错名去 call。
+- **改了什么**（2026-12-18）：`AGENTS.md`「子项目清单」节——`subLeader` 改为 `projLeader`（注明旧名）、Worker 拆为 `agentWorker` / `projWorker` 两条并说明差别（只差所属项目类型，行为相同）；补会话命名约定与呼叫协议两条（只 call 自己负责的项目、别人的项目走负责人、不得改其它 agent 项目）。全项目 grep `subLeader` 仅剩本条 CHANGELOG 的历史记录与 `AGENTS.md` 的「旧名」标注。
+- **说明**：纯文档改动，按发版门禁不 bump、不发版。
+
 ### 变更（新增项目 skill `gdsdxy-recruit`，2026-12-14）
 
 - **为什么改**：广东水利电力职业技术学院招聘系统的入口坑已重复踩两次——只开域名根地址 `#/` 会报「应用加载错误 500」或渲染出没有顶栏与登录按钮的半成品页，上次为此折腾很久。用户 2026-12-14 要求把正确入口与操作路径固定成专属 skill，避免下次重蹈。
