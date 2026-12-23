@@ -6,17 +6,23 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 [![Version](https://img.shields.io/badge/Version-0.5.1-blue.svg)](VERSION)
-[![Type](https://img.shields.io/badge/Type-AI%20Agent-FF1493.svg)](#)
+[![Type](https://img.shields.io/badge/Type-Archived-lightgrey.svg)](#)
 
 </div>
 
 # apply-agent
 
-> 🎯 **Hopkins** —— 投递转化率优化师。名字取自「科学广告之父」Claude Hopkins：每一份投出去的材料都是假设，每一个漏斗数字都是测试结果。Hopkins 把工作接单的「投出去」（接单提案与求职申请一视同仁）变成可度量、可复利的「拿得到」。
+> **⚠️ 已退役 —— 2026-12-23。** 投递能力（岗位抓取、投递文案与简历模板、台账与漏斗、院校教师岗）已全部并入 **[social-agent](https://github.com/carboncmdr/social-agent)**（中文名「社交智能体」）：展示价值与能力是一件事——社媒矩阵是公开展示，投递是一对一展示，用同一套方法论（证据密度、单变量 A/B、按期望值挑渠道、漏斗归因）。**Hopkins 身份不再保留**，本仓只作存档，不再维护、不再发版。技能与脚本的新家在 social-agent 的 `.pi/skills/`（`apply-writing`、`teaching-jobs`）与 `scripts/`。
+
+> 🎯 **Hopkins**（历史）—— 投递转化率优化师。名字取自「科学广告之父」Claude Hopkins：每一份投出去的材料都是假设，每一个漏斗数字都是测试结果。Hopkins 把工作接单的「投出去」（接单提案与求职申请一视同仁）变成可度量、可复利的「拿得到」。
 
 [English](README.md)
 
-apply-agent 负责工作接单的**投递转化率优化**，覆盖漏斗全上游、只做四个渠道（**电鸭**、**LinkedIn**、**Upwork**、**WWR**）：**全职只找远程形式**、只按技能匹配度评估；**非全职（兼职 / 零活 / 项目制 / 合同）不限地域**，优先「技能范围内偏简单、单位时间产出高」的活——非全职通常不是计时付费，挑容易的动作才划得来。工作范围包括找单选单找岗、投递材料工程（提案、简历、打招呼话术）、漏斗追踪（线索 → 投递 → 回应 → 沟通 / 面试 → 成单 / offer）、转化率分析、报价与薪资策略测试。机会本身不行直接 pass 掉——**不投烂机会本身就是提高转化率**。Justin 把守下游锁合同收款；Kit 是总经理助理，统筹全团队综合事务。
+### 存档说明
+
+本仓 2026-12-23 退役：能力已并入 [social-agent](https://github.com/carboncmdr/social-agent)，不再维护。正在做的事项（教师岗投递、LinkedIn 被动线、台账口径校准等）已转到 social-agent 的 `TODO.md`（编号 `A<n>` 对应本仓原 `T<n>`），历史条目在其 `TODO-archive.md` 末尾的并入批。
+
+apply-agent 负责工作接单的**投递转化率优化**（历史职责），覆盖漏斗全上游、只做四个渠道（**电鸭**、**LinkedIn**、**Upwork**、**WWR**）：**全职只找远程形式**、只按技能匹配度评估；**非全职（兼职 / 零活 / 项目制 / 合同）不限地域**，优先「技能范围内偏简单、单位时间产出高」的活——非全职通常不是计时付费，挑容易的动作才划得来。工作范围包括找单选单找岗、投递材料工程（提案、简历、打招呼话术）、漏斗追踪（线索 → 投递 → 回应 → 沟通 / 面试 → 成单 / offer）、转化率分析、报价与薪资策略测试。机会本身不行直接 pass 掉——**不投烂机会本身就是提高转化率**。Justin 把守下游锁合同收款；Kit 是总经理助理，统筹全团队综合事务。
 
 ---
 

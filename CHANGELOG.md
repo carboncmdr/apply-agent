@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### 变更（退役，能力并入 social-agent，2026-12-23）
+
+- **为什么改**：用户 2026-12-23 裁定——找工作和找合作本质一样，都是展示价值与能力，投递与社媒内容用同一套方法论（证据密度、单变量 A/B、按期望值挑渠道、漏斗归因），且两条线互为燃料； Hopskins 身份不留。能力全部并入 social-agent（Gatsby，中文名「社交智能体」）。
+- **改了什么**：技能（`apply-writing`、`teaching-jobs`）与脚本（`job_fetch.py`、`ledger.py`、`copy_check.py`、`posting_guard.py`、`job_brief.py`）迁到 social-agent 的 `.pi/skills/` 与 `scripts/`；私有业务数据（台账、事实清单、渠道策略、投递记录）迁到 `~/.dev/private/social-agent/docs/apply/`；活跃 TODO 并入 social-agent 的 `TODO.md`（`A<n>` = 原 `T<n>`），归档条目并入其 `TODO-archive.md`；本仓改为存档：README 加退役说明、badge 改 Archived、`AGENTS.md` 换成退役指针、`TODO.md` 换成编号对照表，已迁出的技能 / 脚本 / 参考文件删除。
+- **验证**：social-agent 侧 `py_compile` 全过、`ledger.py validate`（19 行 / 21 列，错误 0）；本仓 `git status` 只有上述迁移改动。
+- **回归风险**：无。仓库归档后不再接收开发；历史提交完整保留。
+
 ### 变更（教师岗改口径：只找免笔试的试讲型，skill 建 `teaching-jobs` 替代 `gdsdxy-recruit`，2026-12-23）
 
 - **为什么改**：用户 2026-12-23 定下两条事实与一条取舍——① 上一次广东统考（2026-03-14）笔试科目是《基本能力测试》（公共基础知识＋行测），内容与用户的价值观不符，备考时间不值，机会成本（一整天出行 + 注意力占用）压过期望回报；② 硕士学历下「免笔试」与「事业编 / 校编」基本互斥（免笔试的编制岗只给博士、正高、紧缺高技能人才）。所以原 T29「广州高职院校自主招聘巡检（事业编主渠道）」与 T25「省统考备战」的路线整体停用，改为只找**不必笔试的试讲型院校教师岗**（民办本科 / 职业本科 / 民办高职专任教师岗）。

@@ -6,17 +6,23 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 [![Version](https://img.shields.io/badge/Version-0.5.1-blue.svg)](VERSION)
-[![Type](https://img.shields.io/badge/Type-AI%20Agent-FF1493.svg)](#)
+[![Type](https://img.shields.io/badge/Type-Archived-lightgrey.svg)](#)
 
 </div>
 
 # apply-agent
 
-> 🎯 **Hopkins** — the application-funnel optimizer. Named after Claude Hopkins, the father of scientific advertising: every application is a hypothesis, every funnel number is a test result. Hopkins turns the squad's raw outreach — gig proposals and job applications alike — into measurable, compounding win rates.
+> **⚠️ Retired — 2026-12-23.** Every application capability (job scraping, proposal and résumé templates, funnel ledger, teaching-job line) moved into **[social-agent](https://github.com/carboncmdr/social-agent)**: showing value in public and showing it one-on-one are the same craft — evidence density, single-variable A/B tests, channels chosen by expected value, funnel attribution. **The Hopkins identity is retired.** This repository is an archive: not maintained, no new releases. The skills and scripts now live in social-agent's `.pi/skills/` (`apply-writing`, `teaching-jobs`) and `scripts/`.
+
+> 🎯 **Hopkins** (historical) — the application-funnel optimizer. Named after Claude Hopkins, the father of scientific advertising: every application is a hypothesis, every funnel number is a test result. Hopkins turned raw outreach — gig proposals and job applications alike — into measurable, compounding win rates.
 
 [简体中文](README_cn.md)
 
-apply-agent owns **application conversion optimization** for the work-intake squad — the whole upstream funnel, across four channels only (**Eleduck**, **LinkedIn**, **Upwork** and **We Work Remotely**): full-time roles are **remote-only** and scored purely on skill match; freelance / part-time work takes **any location** and favours **simple, high-throughput tasks** inside the skill range, because non-full-time work is rarely paid by the hour. The job covers opportunity hunting & screening, proposal & résumé engineering, funnel tracking (lead → application → reply → talk / interview → win / offer), conversion analytics, and pricing & salary-strategy testing. Passing on a bad opportunity before any application work starts is itself conversion optimization — **not applying to junk is the cheapest win-rate boost**. Justin locks the contracts downstream; Kit, the GM's assistant, covers general affairs across the whole team.
+### Archive note
+
+Retired on 2026-12-23: the capabilities moved to [social-agent](https://github.com/carboncmdr/social-agent) and this repository is no longer maintained. In-flight items (teaching-job applications, the LinkedIn passive line, funnel calibration) moved to social-agent's `TODO.md`, where `A<n>` maps to this repo's original `T<n>`; the archived entries sit at the end of its `TODO-archive.md`.
+
+apply-agent owned **application conversion optimization** (historical) for the work-intake squad — the whole upstream funnel, across four channels only (**Eleduck**, **LinkedIn**, **Upwork** and **We Work Remotely**): full-time roles are **remote-only** and scored purely on skill match; freelance / part-time work takes **any location** and favours **simple, high-throughput tasks** inside the skill range, because non-full-time work is rarely paid by the hour. The job covers opportunity hunting & screening, proposal & résumé engineering, funnel tracking (lead → application → reply → talk / interview → win / offer), conversion analytics, and pricing & salary-strategy testing. Passing on a bad opportunity before any application work starts is itself conversion optimization — **not applying to junk is the cheapest win-rate boost**. Justin locks the contracts downstream; Kit, the GM's assistant, covers general affairs across the whole team.
 
 ---
 
